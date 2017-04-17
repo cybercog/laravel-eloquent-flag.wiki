@@ -5,7 +5,7 @@ Eloquent boolean & timestamp flagged attributes behavior. Enhance eloquent model
 ## Contents
 
 - [Features](#features)
-- [Available flags list](#available-flags-list)
+- [[Available flags list|available-flags-list]]
 - [How it works](#how-it-works)
 - [Installation](#installation)
 - [Usage](#usage)
