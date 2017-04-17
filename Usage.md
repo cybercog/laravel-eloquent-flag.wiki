@@ -32,6 +32,8 @@ public function up()
 
 *Change `published_at` on any other `Timestamp` flag database column name.*
 
+## Flags usage examples
+
 ### [[Activatable model|activatable-model]]
 
 ### [[Acceptable model|acceptable-model]]
