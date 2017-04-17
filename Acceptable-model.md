@@ -63,7 +63,7 @@ Post::withRejected();
 Post::where('id', 4)->accept();
 ```
 
-#### Deactivate model
+#### Reject model
 
 ```php
 Post::where('id', 4)->reject();
