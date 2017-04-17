@@ -1,4 +1,3 @@
-
 ### Setup a publishable model
 
 #### With boolean flag
