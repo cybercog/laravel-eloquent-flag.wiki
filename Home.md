@@ -30,23 +30,3 @@ Eloquent boolean & timestamp flagged attributes behavior. Enhance eloquent model
 [CyberCog](http://www.cybercog.ru) is a Social Unity of enthusiasts. Research best solutions in product & software development is our passion.
 
 ![cybercog-logo](https://cloud.githubusercontent.com/assets/1849174/18418932/e9edb390-7860-11e6-8a43-aa3fad524664.png)
-
-## Change log
-
-Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
-
-## Contributing
-
-Please see [CONTRIBUTING](CONTRIBUTING.md) for details.
-
-## Testing
-
-Run the tests with:
-
-```sh
-vendor/bin/phpunit
-```
-
-## Security
-
-If you discover any security related issues, please email a.komarev@cybercog.su instead of using the issue tracker.
