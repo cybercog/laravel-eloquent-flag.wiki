@@ -1,3 +1,5 @@
+> Any entity can has more than one flag at the same time. If flags can't work for the same entity simultaneously they are listed in `Conflict` column.
+
 ## Available flags list
 
 | Trait name | Logic | Database column | Flag type | Conflict |
