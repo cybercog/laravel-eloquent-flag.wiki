@@ -1,5 +1,6 @@
 ## Contents
 
+- [[Home|home]]
 - [[Features|features]]
 - [[Available flags list|available-flags-list]]
 - [How it works](#how-it-works)
