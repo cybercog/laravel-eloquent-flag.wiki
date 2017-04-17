@@ -1,6 +1,6 @@
-Setup an acceptable model
+## Setup an acceptable model
 
-#### With boolean flag
+### With boolean flag
 
 ```php
 <?php
@@ -18,7 +18,7 @@ class Post extends Model
 
 *Model must have boolean `is_accepted` column in database table.*
 
-#### With timestamp flag
+### With timestamp flag
 
 ```php
 <?php
@@ -36,34 +36,34 @@ class Post extends Model
 
 *Model must have nullable timestamp `accepted_at` column in database table.*
 
-### Available functions
+## Available functions
 
-#### Get only accepted models
+### Get only accepted models
 
 ```php
 Post::all();
 Post::withoutRejected();
 ```
 
-#### Get only rejected models
+### Get only rejected models
 
 ```php
 Post::onlyRejected();
 ```
 
-#### Get accepted + rejected models
+### Get accepted + rejected models
 
 ```php
 Post::withRejected();
 ```
 
-#### Accept model
+### Accept model
 
 ```php
 Post::where('id', 4)->accept();
 ```
 
-#### Reject model
+### Reject model
 
 ```php
 Post::where('id', 4)->reject();
