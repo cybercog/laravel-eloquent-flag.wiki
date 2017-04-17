@@ -1,0 +1,70 @@
+Setup an acceptable model
+
+#### With boolean flag
+
+```php
+<?php
+
+namespace App\Models;
+
+use Cog\Flag\Traits\Classic\HasAcceptedFlag;
+use Illuminate\Database\Eloquent\Model;
+
+class Post extends Model
+{
+    use HasAcceptedFlag;
+}
+```
+
+*Model must have boolean `is_accepted` column in database table.*
+
+#### With timestamp flag
+
+```php
+<?php
+
+namespace App\Models;
+
+use Cog\Flag\Traits\Classic\HasAcceptedAt;
+use Illuminate\Database\Eloquent\Model;
+
+class Post extends Model
+{
+    use HasAcceptedAt;
+}
+```
+
+*Model must have nullable timestamp `accepted_at` column in database table.*
+
+### Available functions
+
+#### Get only accepted models
+
+```php
+Post::all();
+Post::withoutRejected();
+```
+
+#### Get only rejected models
+
+```php
+Post::onlyRejected();
+```
+
+#### Get accepted + rejected models
+
+```php
+Post::withRejected();
+```
+
+#### Accept model
+
+```php
+Post::where('id', 4)->accept();
+```
+
+#### Deactivate model
+
+```php
+Post::where('id', 4)->reject();
+```
