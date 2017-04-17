@@ -1,4 +1,3 @@
-
 ### Setup an expirable model
 
 #### With boolean flag
