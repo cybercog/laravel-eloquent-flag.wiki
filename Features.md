@@ -1,0 +1,6 @@
+- Designed to work with Laravel Eloquent models
+- Each model can has as many flags as required
+- Each flag adds global query scopes to models
+- 2 logical groups of flags: `Classic`, `Inverse`
+- 2 types of flags: `Boolean`, `Timestamp`
+- Covered with unit tests
