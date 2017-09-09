@@ -5,7 +5,7 @@
 ```php
 public function up()
 {
-    Schema::create('post', function (Blueprint $table) {
+    Schema::create('posts', function (Blueprint $table) {
         $table->increments('id');
         $table->string('title');
         $table->boolean('is_published');
@@ -21,7 +21,7 @@ public function up()
 ```php
 public function up()
 {
-    Schema::create('post', function (Blueprint $table) {
+    Schema::create('posts', function (Blueprint $table) {
         $table->increments('id');
         $table->string('title');
         $table->timestamp('published_at')->nullable();
