@@ -15,7 +15,7 @@ Eloquent boolean & timestamp flagged attributes behavior. Enhance eloquent model
 
 |  | @mention |
 |---|---|
-| ![@a-komarev](https://avatars2.githubusercontent.com/u/1849174?s=64) | [@a-komarev](https://github.com/a-komarev) |
+| ![@antonkomarev](https://avatars2.githubusercontent.com/u/1849174?s=64) | [@antonkomarev](https://github.com/antonkomarev) |
 
 [Eloquent Flag contributors list](../../contributors)
 
