@@ -63,7 +63,7 @@ Post::onlyNotAccepted();
 Post::whereKey(4)->accept();
 ```
 
-### Reject model
+### Undo model accept
 
 ```php
 Post::whereKey(4)->undoAccept();
