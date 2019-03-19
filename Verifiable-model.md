@@ -38,33 +38,33 @@ class Post extends Model
 
 ### Available functions
 
-#### Get only verified models
+#### Get verified + not verified models
 
 ```php
 Post::all();
-Post::withoutUnverified();
+Post::withNotVerified();
 ```
 
-#### Get only unverified models
+#### Get only verified models
 
 ```php
-Post::onlyUnverified();
+Post::withoutNotVerified();
 ```
 
-#### Get verified + unverified models
+#### Get only not verified models
 
 ```php
-Post::withUnverified();
+Post::onlyNotVerified();
 ```
 
 #### Verify model
 
 ```php
-Post::where('id', 4)->verify();
+Post::whereKey(4)->verify();
 ```
 
-#### Unverify model
+#### Undo model verify
 
 ```php
-Post::where('id', 4)->unverify();
+Post::whereKey(4)->undoVerify();
 ```
