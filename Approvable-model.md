@@ -38,33 +38,33 @@ class Post extends Model
 
 ### Available functions
 
-#### Get only approved models
+#### Get approved + not approved models
 
 ```php
 Post::all();
-Post::withoutDisapproved();
+Post::withNotApproved();
 ```
 
-#### Get only disapproved models
+#### Get only approved models
 
 ```php
-Post::onlyDisapproved();
+Post::withoutNotApproved();
 ```
 
-#### Get approved + disapproved models
+#### Get only not approved models
 
 ```php
-Post::withDisapproved();
+Post::onlyNotApproved();
 ```
 
 #### Approve model
 
 ```php
-Post::where('id', 4)->approve();
+Post::whereKey(4)->approve();
 ```
 
-#### Disapprove model
+#### Undo model approve
 
 ```php
-Post::where('id', 4)->disapprove();
+Post::whereKey(4)->undoApprove();
 ```
