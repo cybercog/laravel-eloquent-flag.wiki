@@ -43,35 +43,35 @@ By default all records that have a `is_kept` equals to 0 will be excluded from y
 
 ### Available functions
 
-#### Get only kept models
+#### Get kept + not kept models
 
 ```php
 Post::all();
-Post::withoutUnkept();
+Post::withNotKept();
 ```
 
-#### Get only unkept models
+#### Get only kept models
 
 ```php
-Post::onlyUnkept();
+Post::withoutNotKept();
 ```
 
-#### Get kept + unkept models
+#### Get only not kept models
 
 ```php
-Post::withUnkept();
+Post::onlyNotKept();
 ```
 
 #### Keep model
 
 ```php
-Post::where('id', 4)->keep();
+Post::whereKey(4)->keep();
 ```
 
-#### Unkeep model
+#### Undo model keep
 
 ```php
-Post::where('id', 4)->unkeep();
+Post::whereKey(4)->undoKeep();
 ```
 
 #### Get unkept models which older than hours
