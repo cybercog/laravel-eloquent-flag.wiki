@@ -31,7 +31,7 @@ Post::withNotActivated();
 Post::withoutNotActivated();
 ```
 
-#### Get only deactivated models
+#### Get only not activated models
 
 ```php
 Post::onlyNotActivated();
@@ -43,7 +43,7 @@ Post::onlyNotActivated();
 Post::whereKey(4)->activate();
 ```
 
-#### Deactivate model
+#### Undo model activation
 
 ```php
 Post::whereKey(4)->undoActivate();
