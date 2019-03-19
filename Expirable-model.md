@@ -38,10 +38,16 @@ class Post extends Model
 
 ### Available functions
 
-#### Get only not expired models
+#### Get expired + not expired models
 
 ```php
 Post::all();
+Post::withExpired();
+```
+
+#### Get only not expired models
+
+```php
 Post::withoutExpired();
 ```
 
@@ -51,20 +57,14 @@ Post::withoutExpired();
 Post::onlyExpired();
 ```
 
-#### Get expired + not expired models
-
-```php
-Post::withExpired();
-```
-
 #### Set expire flag to model
 
 ```php
-Post::where('id', 4)->expire();
+Post::whereKey(4)->expire();
 ```
 
 #### Remove expire flag from model
 
 ```php
-Post::where('id', 4)->unexpire();
+Post::whereKey(4)->undoExpire();
 ```
