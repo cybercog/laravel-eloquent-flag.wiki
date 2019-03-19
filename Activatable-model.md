@@ -18,23 +18,23 @@ class Post extends Model
 
 ### Available functions
 
-#### Get only active models
+#### Get activated + not activated models
 
 ```php
 Post::all();
-Post::withoutDeactivated();
+Post::withNotActivated();
+```
+
+#### Get only active models
+
+```php
+Post::withoutNotActivated();
 ```
 
 #### Get only deactivated models
 
 ```php
-Post::onlyDeactivated();
-```
-
-#### Get active + deactivated models
-
-```php
-Post::withDeactivated();
+Post::onlyNotActivated();
 ```
 
 #### Activate model
@@ -46,5 +46,5 @@ Post::where('id', 4)->activate();
 #### Deactivate model
 
 ```php
-Post::where('id', 4)->deactivate();
+Post::where('id', 4)->undoActivate();
 ```
