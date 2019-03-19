@@ -38,10 +38,16 @@ class Post extends Model
 
 ### Available functions
 
-#### Get only not closed models
+#### Get closed + not closed models
 
 ```php
 Post::all();
+Post::withClosed();
+```
+
+#### Get only not closed models
+
+```php
 Post::withoutClosed();
 ```
 
@@ -51,20 +57,14 @@ Post::withoutClosed();
 Post::onlyClosed();
 ```
 
-#### Get closed + not closed models
-
-```php
-Post::withClosed();
-```
-
 #### Set close flag to model
 
 ```php
-Post::where('id', 4)->close();
+Post::whereKey(4)->close();
 ```
 
 #### Remove close flag from model
 
 ```php
-Post::where('id', 4)->open();
+Post::whereKey(4)->undoClose();
 ```
