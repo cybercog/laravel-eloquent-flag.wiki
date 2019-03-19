@@ -40,11 +40,11 @@ Post::onlyNotActivated();
 #### Activate model
 
 ```php
-Post::where('id', 4)->activate();
+Post::whereKey(4)->activate();
 ```
 
 #### Deactivate model
 
 ```php
-Post::where('id', 4)->undoActivate();
+Post::whereKey(4)->undoActivate();
 ```
