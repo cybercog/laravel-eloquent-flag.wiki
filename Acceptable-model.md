@@ -38,33 +38,33 @@ class Post extends Model
 
 ## Available functions
 
-### Get only accepted models
+### Get accepted + not accepted models
 
 ```php
 Post::all();
-Post::withoutRejected();
+Post::withNotAccepted();
 ```
 
-### Get only rejected models
+### Get only accepted models
 
 ```php
-Post::onlyRejected();
+Post::withoutNotAccepted();
 ```
 
-### Get accepted + rejected models
+### Get only not accepted models
 
 ```php
-Post::withRejected();
+Post::onlyNotAccepted();
 ```
 
 ### Accept model
 
 ```php
-Post::where('id', 4)->accept();
+Post::whereKey(4)->accept();
 ```
 
 ### Reject model
 
 ```php
-Post::where('id', 4)->reject();
+Post::whereKey(4)->undoAccept();
 ```
