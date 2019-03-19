@@ -38,23 +38,23 @@ class Post extends Model
 
 ### Available functions
 
-#### Get only published models
+#### Get published + not published models
 
 ```php
 Post::all();
-Post::withoutUnpublished();
+Post::withNotPublished();
 ```
 
-#### Get only unpublished models
+#### Get only published models
 
 ```php
-Post::onlyUnpublished();
+Post::withoutNotPublished();
 ```
 
-#### Get published + unpublished models
+#### Get only not published models
 
 ```php
-Post::withUnpublished();
+Post::onlyNotPublished();
 ```
 
 #### Publish model
@@ -63,8 +63,8 @@ Post::withUnpublished();
 Post::where('id', 4)->publish();
 ```
 
-#### Unpublish model
+#### Undo model publish
 
 ```php
-Post::where('id', 4)->unpublish();
+Post::where('id', 4)->undoPublish();
 ```
