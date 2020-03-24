@@ -47,19 +47,19 @@ By default all records that have a `is_kept` equals to 0 will be excluded from y
 
 ```php
 Post::all();
-Post::withNotKept();
+Post::withNotKept()->get();
 ```
 
 #### Get only kept models
 
 ```php
-Post::withoutNotKept();
+Post::withoutNotKept()->get();
 ```
 
 #### Get only not kept models
 
 ```php
-Post::onlyNotKept();
+Post::onlyNotKept()->get();
 ```
 
 #### Keep model
