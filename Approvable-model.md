@@ -42,19 +42,19 @@ class Post extends Model
 
 ```php
 Post::all();
-Post::withNotApproved();
+Post::withNotApproved()->get();
 ```
 
 #### Get only approved models
 
 ```php
-Post::withoutNotApproved();
+Post::withoutNotApproved()->get();
 ```
 
 #### Get only not approved models
 
 ```php
-Post::onlyNotApproved();
+Post::onlyNotApproved()->get();
 ```
 
 #### Approve model
