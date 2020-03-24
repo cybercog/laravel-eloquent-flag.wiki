@@ -42,19 +42,19 @@ class Post extends Model
 
 ```php
 Post::all();
-Post::withNotPublished();
+Post::withNotPublished()->get();
 ```
 
 #### Get only published models
 
 ```php
-Post::withoutNotPublished();
+Post::withoutNotPublished()->get();
 ```
 
 #### Get only not published models
 
 ```php
-Post::onlyNotPublished();
+Post::onlyNotPublished()->get();
 ```
 
 #### Publish model
