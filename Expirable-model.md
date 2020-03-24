@@ -42,19 +42,19 @@ class Post extends Model
 
 ```php
 Post::all();
-Post::withExpired();
+Post::withExpired()->get();
 ```
 
 #### Get only not expired models
 
 ```php
-Post::withoutExpired();
+Post::withoutExpired()->get();
 ```
 
 #### Get only expired models
 
 ```php
-Post::onlyExpired();
+Post::onlyExpired()->get();
 ```
 
 #### Set expire flag to model
