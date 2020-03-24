@@ -42,19 +42,19 @@ class Post extends Model
 
 ```php
 Post::all();
-Post::withNotAccepted();
+Post::withNotAccepted()->get();
 ```
 
 ### Get only accepted models
 
 ```php
-Post::withoutNotAccepted();
+Post::withoutNotAccepted()->get();
 ```
 
 ### Get only not accepted models
 
 ```php
-Post::onlyNotAccepted();
+Post::onlyNotAccepted()->get();
 ```
 
 ### Accept model
