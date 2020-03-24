@@ -22,19 +22,19 @@ class Post extends Model
 
 ```php
 Post::all();
-Post::withNotActivated();
+Post::withNotActivated()->get();
 ```
 
 #### Get only active models
 
 ```php
-Post::withoutNotActivated();
+Post::withoutNotActivated()->get();
 ```
 
 #### Get only not activated models
 
 ```php
-Post::onlyNotActivated();
+Post::onlyNotActivated()->get();
 ```
 
 #### Activate model
