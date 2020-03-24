@@ -42,19 +42,19 @@ class Post extends Model
 
 ```php
 Post::all();
-Post::withNotVerified();
+Post::withNotVerified()->get();
 ```
 
 #### Get only verified models
 
 ```php
-Post::withoutNotVerified();
+Post::withoutNotVerified()->get();
 ```
 
 #### Get only not verified models
 
 ```php
-Post::onlyNotVerified();
+Post::onlyNotVerified()->get();
 ```
 
 #### Verify model
