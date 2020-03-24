@@ -42,19 +42,19 @@ class Post extends Model
 
 ```php
 Post::all();
-Post::withClosed();
+Post::withClosed()->get();
 ```
 
 #### Get only not closed models
 
 ```php
-Post::withoutClosed();
+Post::withoutClosed()->get();
 ```
 
 #### Get only closed models
 
 ```php
-Post::onlyClosed();
+Post::onlyClosed()->get();
 ```
 
 #### Set close flag to model
